@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShredLens — Support</title>
+<style>
+  :root{
+    --bg:#0e0f12; --panel:#16181d; --text:#e9eaed; --muted:#9aa0aa;
+    --line:#262a31; --accent:#e8c34a;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#f6f7f9; --panel:#ffffff; --text:#15171b; --muted:#5b616b;
+           --line:#e4e7ec; --accent:#a9821a; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:720px;margin:0 auto;padding:56px 22px 80px;}
+  .kicker{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--accent);}
+  h1{font-size:32px;line-height:1.15;margin:.5rem 0 .4rem;letter-spacing:-.01em;}
+  .tagline{color:var(--muted);font-size:17px;margin-bottom:2.4rem;}
+  h2{font-size:18px;margin:2.2rem 0 .6rem;letter-spacing:-.005em;}
+  p,li{color:var(--text);}
+  .muted{color:var(--muted);}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  ul{padding-left:1.15rem;margin:.4rem 0;}
+  li{margin:.45rem 0;}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:20px 22px;margin:1.6rem 0;}
+  .contact{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;}
+  .contact .em{font-size:18px;font-weight:600;}
+  .q{font-weight:600;color:var(--text);margin-top:1.1rem;}
+  hr{border:none;border-top:1px solid var(--line);margin:2.6rem 0;}
+  footer{color:var(--muted);font-size:13px;margin-top:2.4rem;}
+  footer a{color:var(--muted);text-decoration:underline;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">ShredLens</div>
+  <h1>Support</h1>
+  <div class="tagline">An authentic fisheye skate cam for iPhone — record, review, keep the ones you love.</div>
+
+  <div class="card contact">
+    <span class="muted">Get help:</span>
+    <a class="em" href="mailto:sander.b.lyngstad@gmail.com">sander.b.lyngstad@gmail.com</a>
+  </div>
+  <p class="muted">Email us with your iPhone model and iOS version and we'll get back to you as soon as we can.</p>
+
+  <h2>Getting started</h2>
+  <ul>
+    <li><strong>Grant Camera &amp; Microphone access</strong> when the app asks — they're needed to record.</li>
+    <li><strong>Pick a look:</strong> swipe the wheel between <em>Clean Fish</em> (modern) and <em>Tape Fish</em> (vintage MiniDV).</li>
+    <li><strong>Record:</strong> tap the red button to start, tap again to stop.</li>
+    <li><strong>Keep or drop it:</strong> after each clip, choose Save, Retry or Delete.</li>
+    <li><strong>Import an existing video:</strong> tap the thumbnail button at the bottom-left to run a video already in your Photos through the fisheye look.</li>
+  </ul>
+
+  <h2>Common questions</h2>
+  <p class="q">The live preview is black or won't start.</p>
+  <p>Make sure Camera access is enabled in <span class="muted">Settings → ShredLens</span>. If your iPhone has no ultra-wide camera, use the import button to run an existing video through the filter instead.</p>
+
+  <p class="q">Where do my saved clips go?</p>
+  <p>Straight to your iPhone's Photos library. ShredLens never uploads them anywhere.</p>
+
+  <p class="q">Do I need an account?</p>
+  <p>No. There's no sign-up and no login — just open the app and film.</p>
+
+  <p class="q">How long a video can I import?</p>
+  <p>Up to about five minutes per clip. Longer clips can be trimmed in Photos first.</p>
+
+  <hr>
+  <p class="muted">Still stuck? Email
+  <a href="mailto:sander.b.lyngstad@gmail.com">sander.b.lyngstad@gmail.com</a> and we'll help you out.</p>
+
+  <footer>
+    © 2026 Alfa Edge AS · <a href="./privacy.html">Privacy Policy</a>
+  </footer>
+</div>
+</body>
+</html>
